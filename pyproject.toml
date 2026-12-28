@@ -1,0 +1,9 @@
+[build-system]                           # how the package gets built
+requires = ["hatchling"]                 # install the Hatchling build tool first
+build-backend = "hatchling.build"        # use Hatchling to build the package
+
+[project]                                # details about your package
+name = "aws_interface"                   # name used by pip
+version = "0.1.0"                        # bump this with each release
+requires-python = ">=3.10"               # minimum Python version
+dependencies = ["boto3"]                 # AWS SDK, installed automatically
