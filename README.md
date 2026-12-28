@@ -14,7 +14,10 @@ Common products & interactions with each are as such:
 - Creation of Folders & Subfolders.
 - Reads & Writes of Files.
 
+In its present form, this repo now has the capacity to read & write files within S3 Buckets (2026-12-28)
+
 ### EC2
 - EC2 Instance Creation.
 
 This is the scope as it stands currently, other use cases will be generated as required.
+
